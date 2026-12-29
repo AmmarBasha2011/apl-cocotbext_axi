@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة cocotbext_axi للغة APL
 
 مكتبة cocotbext للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cocotbext`.
